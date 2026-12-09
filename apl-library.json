@@ -1,20 +1,20 @@
 {
-  "name": "halo",
-  "package": "halo",
-  "version": "1.0.0",
-  "title": "مكتبة halo — مكتبة halo للغة APL للغة APL",
-  "description": "مكتبة halo للغة APL. كلمات عربية للغة APL تلف حزمة halo.",
-  "entry": "halo_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "halo"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "halo"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-halo"
+ "name": "halo",
+ "package": "halo",
+ "version": "1.0.0",
+ "title": "مكتبة halo للغة APL",
+ "description": "مكتبة halo للغة APL. كلمات عربية للغة APL تلف حزمة halo.",
+ "entry": "halo_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "halo"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "halo"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-halo"
 }
